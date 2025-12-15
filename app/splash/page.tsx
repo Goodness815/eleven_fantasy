@@ -22,8 +22,8 @@ export default function SplashScreen() {
           src="/assets/logo_sm.png"
           alt="Eleven Fantasy Logo"
           className="brightness-0 invert"
-          width={200}
-          height={200}
+          width={120}
+          height={120}
         />
 
         <div className="text-center">
