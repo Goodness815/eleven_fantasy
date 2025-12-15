@@ -1,33 +1,34 @@
-import './globals.css';
-import type { Metadata } from 'next';
+import "./globals.css";
+import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: 'Eleven Fantasy',
-  description: 'Fantasy football game',
-  manifest: '/manifest.json',
-  themeColor: '#B851D5',
-  viewport: 'width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no',
+  title: "Eleven Fantasy",
+  description: "Fantasy football game",
+  manifest: "/manifest.json",
+  themeColor: "#B851D5",
+  viewport:
+    "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no",
   appleWebApp: {
     capable: true,
-    statusBarStyle: 'default',
-    title: 'Eleven Fantasy',
+    statusBarStyle: "default",
+    title: "Eleven Fantasy",
   },
   openGraph: {
-    title: 'Eleven Fantasy',
-    description: 'Fantasy football game',
+    title: "Eleven Fantasy",
+    description: "Fantasy football game",
     images: [
       {
-        url: 'https://bolt.new/static/og_default.png',
+        url: "https://bolt.new/static/og_default.png",
       },
     ],
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Eleven Fantasy',
-    description: 'Fantasy football game',
+    card: "summary_large_image",
+    title: "Eleven Fantasy",
+    description: "Fantasy football game",
     images: [
       {
-        url: 'https://bolt.new/static/og_default.png',
+        url: "https://bolt.new/static/og_default.png",
       },
     ],
   },

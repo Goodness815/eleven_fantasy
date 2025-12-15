@@ -1,23 +1,23 @@
-'use client';
+"use client";
 
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { Home, Dribbble, Trophy, User } from 'lucide-react';
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Home, Dribbble, Trophy, User } from "lucide-react";
 
 export default function BottomNav() {
   const pathname = usePathname();
 
   const navItems = [
-    { href: '/home', icon: Home, label: 'Home' },
-    { href: '/matches', icon: Dribbble, label: 'Matches' },
-    { href: '/leaderboard', icon: Trophy, label: 'Leaderboard' },
-    { href: '/profile', icon: User, label: 'Profile' },
+    { href: "/home", icon: Home, label: "Home" },
+    { href: "/matches", icon: Dribbble, label: "Matches" },
+    { href: "/leaderboard", icon: Trophy, label: "Leaderboard" },
+    { href: "/profile", icon: User, label: "Profile" },
   ];
 
   return (
     <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 z-50">
       <div className="max-w-md mx-auto px-4">
-        <div className="flex justify-around items-center h-16">
+        <div className="flex justify-between items-center h-16">
           {navItems.map((item) => {
             const isActive = pathname === item.href;
             const Icon = item.icon;
@@ -30,19 +30,19 @@ export default function BottomNav() {
               >
                 <Icon
                   className={`w-6 h-6 mb-1 ${
-                    isActive ? 'text-[#B851D5]' : 'text-gray-400'
+                    isActive ? "text-[#450058]" : "text-gray-400"
                   }`}
                   strokeWidth={isActive ? 2.5 : 2}
                 />
                 <span
                   className={`text-xs ${
-                    isActive ? 'text-[#B851D5] font-semibold' : 'text-gray-400'
+                    isActive ? "text-[#450058] font-semibold" : "text-gray-400"
                   }`}
                 >
                   {item.label}
                 </span>
                 {isActive && (
-                  <div className="absolute bottom-0 w-12 h-1 bg-[#B851D5] rounded-t-full" />
+                  <div className="absolute bottom-0 w-12 h-1 bg-[#450058] rounded-t-full" />
                 )}
               </Link>
             );
